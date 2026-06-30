@@ -1,0 +1,6 @@
+{
+  "name": "Penux WooCommerce Panel",
+  "description": "پلاگین پنل کاربری فوق پیشرفته و مدرن پنکس برای ووکامرس - با امکانات تیکتینگ، کیف پول، باشگاه مشتریان، پیامک و سفارشی‌سازی کامل",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
