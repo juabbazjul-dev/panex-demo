@@ -18,3 +18,4 @@ View your app in AI Studio: https://ai.studio/apps/58d967fa-374e-4c22-96e7-fa8bb
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+"# panex-demo" 
